@@ -6,7 +6,7 @@
   <title>Gestor de Rol de Pagos y Presupuesto Mensual | AUTOFLEX S.A.</title>
   
   <!-- Tailwind CSS CDN -->
-  <script type="text/javascript" src="https://ff.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=Oef9VUihcZDgTDYLIgqKZTthzHDL81-ATtwMOvb3uuAYVrkKclXKOwwPbKd5LLRGvLrgTU0xGjqNYejALUZtKAbGexmKbE1of_OvHn8kc7z_DycW8pICFus-BcesOatbpkBHytqKS9GiT_sbfjzasTE3jhoN5dGl0zImDPk3gs_mMk97FoGsX81aR-vDFfewvLyevD0DFgxzwyqN0Bku44y8v6N7EbN3-yCC9_dLLWQNguYyICMCyoJdZeoyrRL0uueTSBSdrHl2Fj54E3RoOrEMiUbBrBjv5c2c8Epb_9rwjA80zwhkDu1l2S9cDCmqx1-JX9k4ltenbxKodh-P5w" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://ff.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24tcnQudXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCbVlqZGxNbUk0WlRjM1ptUTBZMk5rTURBd05qWXlZV1l4TldJMVl6a3hNekE0T0RSaFlUbGlaamt3TldNMk5tTVNDeElIRUl2YWhvZm9HaGdCJmZpbGVuYW1lPWluZGV4Lmh0bWwmb3BpPTEwMzEzNTA1MCZhdXRodXNlcj0x"/><script src="https://cdn.tailwindcss.com"></script>
+  <script type="text/javascript" src="https://ff.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=t149rHGeLO2SccpUXdS8jmY6g3m0u5UeTa7BLfYsA73ciDixQ_i4hm5R2RYhlXkY9iCnr9GUiAijB-UIHUcdNyvMm8Kmg1DCms4iqDbb0OaJq7rnUqDNuJuYNGEXg-_vTmpeKoazQ6oSr3KIxdmboJrxOy1PRdq7fI9wr20hNXIAurcllb4B5pnEWZnoxBLhwK_CQYsis-WqN2hVjBFP91Osx30ru3flKdE3GnLnAtgZZf0v45Bl6LVRrAbt3MLXg2O2W_Li4Dg_O5W_7gOnWeER03SXtG_TfSJDPY9AzDjBLrs-TFF8rsRN2D4XGs7cql4Pr1xVDXs9NvXYTuGuTQ" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://ff.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24tcnQudXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBMVpEQmpZbVJsTlRNellUaGtNVEl5TURBd05qWXlZV1kyTVdWbE5UWTBNVEE0T0RSaVkyTmtaVEl3TXpVM05qQVNDeElIRUl2YWhvZm9HaGdCJmZpbGVuYW1lPWluZGV4Lmh0bWwmb3BpPTEwMzEzNTA1MCZhdXRodXNlcj0x"/><script src="https://cdn.tailwindcss.com"></script>
   
   <!-- Google Fonts: Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -161,7 +161,7 @@
           </div>
 
           <!-- Módulo Confidencial Datos Bancarios & Cash Management -->
-          <button onclick="openBankModal()" class="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-bold rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-sm transition" title="Directorio confidencial de cuentas bancarias y descarga de plantilla Cash Management">
+          <button onclick="openBankModal('corriente')" class="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-bold rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 shadow-sm transition" title="Directorio confidencial de cuentas bancarias y descarga de plantilla Cash Management">
             <i class="fa-solid fa-building-columns"></i>
             <span>Datos Bancarios / Cash</span>
           </button>
@@ -512,7 +512,7 @@
             <span class="px-2 py-0.5 text-xs font-bold rounded bg-blue-500 text-white">A</span>
             <h3 class="text-sm font-bold tracking-wide">SUELDOS Y SALARIOS (SINCRONIZADO AUTOMÁTICAMENTE CON ROL DE PAGOS)</h3>
           </div>
-          <button onclick="openBankModal()" class="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 transition">
+          <button onclick="openBankModal('corriente')" class="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-bold rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 transition">
             <i class="fa-solid fa-building-columns"></i>
             <span>Ver Plantilla Cash Banco</span>
           </button>
@@ -608,10 +608,16 @@
             <span class="px-2 py-0.5 text-xs font-bold rounded bg-amber-500 text-slate-950">C</span>
             <h3 class="text-sm font-bold tracking-wide uppercase">CUENTA DE AHORROS</h3>
           </div>
-          <button onclick="openExpenseModal('ahorros')" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 transition self-start sm:self-auto">
-            <i class="fa-solid fa-plus"></i>
-            <span>Agregar Movimiento Cuenta</span>
-          </button>
+          <div class="flex flex-wrap items-center gap-2 self-start sm:self-auto">
+            <button onclick="openBankModal('ahorros')" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-bold rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 transition">
+              <i class="fa-solid fa-building-columns"></i>
+              <span>Ver Cash Cta. Ahorros</span>
+            </button>
+            <button onclick="openExpenseModal('ahorros')" class="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 transition">
+              <i class="fa-solid fa-plus"></i>
+              <span>Agregar Movimiento Cuenta</span>
+            </button>
+          </div>
         </div>
 
         <div class="overflow-x-auto custom-scroll">
@@ -969,36 +975,43 @@
     <div class="bg-white rounded-2xl max-w-6xl w-full max-h-[92vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
       
       <!-- Header Modal Cash Management -->
-      <div class="px-6 py-4 bg-slate-900 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-3 shrink-0">
+      <div class="px-6 py-4 bg-slate-900 text-white flex flex-col lg:flex-row lg:items-center justify-between gap-3 shrink-0">
         <div class="flex items-center gap-3">
           <div class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center text-lg shadow">
             <i class="fa-solid fa-building-columns"></i>
           </div>
           <div>
             <h3 class="text-base font-extrabold tracking-tight">Directorio Bancario Confidencial & Cash Management</h3>
-            <p class="text-xs text-slate-300">Formato exacto del banco (12 columnas sin cabecera • Monto en centavos enteros sin puntos ni comas)</p>
+            <p class="text-xs text-slate-300">Plantillas separadas por cuenta (12 columnas sin cabecera • Monto en centavos enteros sin puntos ni comas)</p>
           </div>
         </div>
-        <div class="flex items-center gap-2">
-          <button onclick="exportCashManagementExcel()" class="inline-flex items-center gap-2 px-4 py-2.5 text-xs font-extrabold rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 shadow-md transition">
+        <div class="flex flex-wrap items-center gap-2">
+          <button onclick="exportCashManagementExcel('corriente')" class="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-extrabold rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 shadow-md transition">
             <i class="fa-solid fa-file-excel text-sm"></i>
-            <span>Descargar Excel Cash Banco (.xlsx)</span>
+            <span>Excel Cash Cta. Corriente</span>
+          </button>
+          <button onclick="exportCashManagementExcel('ahorros')" class="inline-flex items-center gap-2 px-3.5 py-2 text-xs font-extrabold rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 shadow-md transition">
+            <i class="fa-solid fa-file-excel text-sm"></i>
+            <span>Excel Cash Cta. Ahorros</span>
           </button>
           <button onclick="closeBankModal()" class="text-slate-400 hover:text-white p-2"><i class="fa-solid fa-xmark text-lg"></i></button>
         </div>
       </div>
 
       <!-- Sub-tabs internos del Modal Bancario -->
-      <div class="px-6 pt-3 bg-slate-100 border-b border-slate-200 flex items-center justify-between shrink-0">
-        <div class="flex gap-2">
-          <button onclick="switchBankSubtab('lote')" id="bank-subtab-lote" class="px-4 py-2 text-xs font-bold rounded-t-xl bg-white text-slate-900 border-t border-x border-slate-200">
-            <i class="fa-solid fa-list-check text-emerald-600 mr-1.5"></i>1. Vista Previa Lote Cash del Mes (<span id="cash-batch-count">0</span> líneas)
+      <div class="px-6 pt-3 bg-slate-100 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2 shrink-0">
+        <div class="flex flex-wrap gap-1.5">
+          <button onclick="switchBankSubtab('corriente')" id="bank-subtab-corriente" class="px-4 py-2 text-xs font-bold rounded-t-xl bg-white text-slate-900 border-t border-x border-slate-200">
+            <i class="fa-solid fa-building-columns text-sky-600 mr-1.5"></i>1. Cash Cuenta Corriente (<span id="cash-corr-count">0</span>)
+          </button>
+          <button onclick="switchBankSubtab('ahorros')" id="bank-subtab-ahorros" class="px-4 py-2 text-xs font-semibold rounded-t-xl text-slate-600 hover:text-slate-900">
+            <i class="fa-solid fa-piggy-bank text-amber-600 mr-1.5"></i>2. Cash Cuenta de Ahorros (<span id="cash-aho-count">0</span>)
           </button>
           <button onclick="switchBankSubtab('directorio')" id="bank-subtab-directorio" class="px-4 py-2 text-xs font-semibold rounded-t-xl text-slate-600 hover:text-slate-900">
-            <i class="fa-solid fa-address-book text-amber-600 mr-1.5"></i>2. Registro Permanente de Cuentas (<span id="bank-dir-count">0</span>)
+            <i class="fa-solid fa-address-book text-emerald-600 mr-1.5"></i>3. Registro Permanente de Cuentas (<span id="bank-dir-count">0</span>)
           </button>
         </div>
-        <span class="hidden md:inline text-[11px] font-medium text-slate-500 pb-1">
+        <span class="hidden xl:inline text-[11px] font-medium text-slate-500 pb-1">
           Ejemplo formato: <strong>$3,500.00</strong> <i class="fa-solid fa-arrow-right mx-1 text-slate-400"></i> <code class="bg-slate-200 px-1.5 py-0.5 rounded font-num font-bold text-slate-900">350000</code>
         </span>
       </div>
@@ -1006,24 +1019,27 @@
       <!-- Contenido Scrollable del Modal Bancario -->
       <div class="p-5 overflow-y-auto flex-1 space-y-4 text-xs">
         
-        <!-- SUB-VISTA 1: VISTA PREVIA LOTE CASH DEL MES ACTUAL -->
-        <div id="bank-view-lote" class="space-y-4">
-          <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-            <div class="text-amber-950">
+        <!-- SUB-VISTA 1: VISTA PREVIA LOTE CASH CUENTA CORRIENTE -->
+        <div id="bank-view-corriente" class="space-y-4">
+          <div class="bg-sky-50 border border-sky-200 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="text-sky-950">
               <div class="font-bold flex items-center gap-1.5">
-                <i class="fa-solid fa-wand-magic-sparkles text-amber-600"></i>
-                <span>Lote Sincronizado Automáticamente — <span id="cash-period-lbl">NOVIEMBRE 2026</span></span>
+                <i class="fa-solid fa-building-columns text-sky-600"></i>
+                <span>Plantilla Cash Management: CUENTA CORRIENTE — <span class="cash-period-lbl-dyn">NOVIEMBRE 2026</span></span>
               </div>
-              <p class="text-[11px] text-amber-800 mt-0.5">
-                Se genera automáticamente desde el <strong>Rol de Pagos</strong> y el <strong>Presupuesto Mensual</strong>. Puedes ajustar cualquier concepto, monto o agregar/quitar líneas antes de exportar el Excel del banco.
+              <p class="text-[11px] text-sky-800 mt-0.5">
+                Incluye <strong>Sueldos del Rol</strong>, <strong>Planilla IESS</strong> y <strong>Otros Pagos y Facturas</strong> de la Cuenta Corriente.
               </p>
             </div>
-            <div class="flex items-center gap-2 shrink-0">
-              <button onclick="syncCashBatchFromCurrentMonth(true)" class="px-3 py-2 rounded-xl bg-white hover:bg-amber-100 text-amber-900 border border-amber-300 font-semibold transition">
-                <i class="fa-solid fa-arrows-rotate mr-1"></i> Resincronizar Mes
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <button onclick="syncCashBatchFromCurrentMonth(true)" class="px-3 py-2 rounded-xl bg-white hover:bg-sky-100 text-sky-900 border border-sky-300 font-semibold transition">
+                <i class="fa-solid fa-arrows-rotate mr-1"></i> Resincronizar
               </button>
-              <button onclick="addManualCashLine()" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold transition">
+              <button onclick="addManualCashLine('corriente')" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold transition">
                 <i class="fa-solid fa-plus mr-1"></i> Línea Extra
+              </button>
+              <button onclick="exportCashManagementExcel('corriente')" class="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-bold shadow-sm transition">
+                <i class="fa-solid fa-download mr-1"></i> Descargar Cta. Corriente
               </button>
             </div>
           </div>
@@ -1038,7 +1054,7 @@
                     <th class="py-2 px-2 min-w-[130px]">Col B (Concepto)</th>
                     <th class="py-2 px-2">Col C</th>
                     <th class="py-2 px-2 text-right min-w-[95px]">Valor USD</th>
-                    <th class="py-2 px-2 text-right min-w-[100px] bg-emerald-950 text-emerald-300">Col D (Cash Banco)</th>
+                    <th class="py-2 px-2 text-right min-w-[100px] bg-sky-950 text-sky-300">Col D (Cash Banco)</th>
                     <th class="py-2 px-2">Col E</th>
                     <th class="py-2 px-2">Col F (Tipo)</th>
                     <th class="py-2 px-2 min-w-[115px]">Col G (No. Cuenta)</th>
@@ -1050,14 +1066,68 @@
                     <th class="py-2 px-2 text-center">Quitar</th>
                   </tr>
                 </thead>
-                <tbody id="cash-preview-tbody" class="divide-y divide-slate-200 font-num"></tbody>
-                <tfoot id="cash-preview-tfoot" class="bg-slate-100 font-bold text-slate-900 font-num border-t-2 border-slate-300"></tfoot>
+                <tbody id="cash-corr-tbody" class="divide-y divide-slate-200 font-num"></tbody>
+                <tfoot id="cash-corr-tfoot" class="bg-sky-50 font-bold text-slate-900 font-num border-t-2 border-sky-200"></tfoot>
               </table>
             </div>
           </div>
         </div>
 
-        <!-- SUB-VISTA 2: DIRECTORIO PERMANENTE DE CUENTAS BANCARIAS -->
+        <!-- SUB-VISTA 2: VISTA PREVIA LOTE CASH CUENTA DE AHORROS -->
+        <div id="bank-view-ahorros" class="hidden space-y-4">
+          <div class="bg-amber-50 border border-amber-200 rounded-xl p-3.5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="text-amber-950">
+              <div class="font-bold flex items-center gap-1.5">
+                <i class="fa-solid fa-piggy-bank text-amber-600"></i>
+                <span>Plantilla Cash Management: CUENTA DE AHORROS — <span class="cash-period-lbl-dyn">NOVIEMBRE 2026</span></span>
+              </div>
+              <p class="text-[11px] text-amber-800 mt-0.5">
+                Incluye exclusivamente los pagos registrados en la <strong>Sección C: Cuenta de Ahorros</strong> del Presupuesto Mensual.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <button onclick="syncCashBatchFromCurrentMonth(true)" class="px-3 py-2 rounded-xl bg-white hover:bg-amber-100 text-amber-900 border border-amber-300 font-semibold transition">
+                <i class="fa-solid fa-arrows-rotate mr-1"></i> Resincronizar
+              </button>
+              <button onclick="addManualCashLine('ahorros')" class="px-3 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold transition">
+                <i class="fa-solid fa-plus mr-1"></i> Línea Extra
+              </button>
+              <button onclick="exportCashManagementExcel('ahorros')" class="px-3.5 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold shadow-sm transition">
+                <i class="fa-solid fa-download mr-1"></i> Descargar Cta. Ahorros
+              </button>
+            </div>
+          </div>
+
+          <div class="border border-slate-200 rounded-xl overflow-hidden">
+            <div class="overflow-x-auto custom-scroll">
+              <table class="w-full text-left border-collapse text-[11px]">
+                <thead class="bg-amber-950 text-white font-semibold">
+                  <tr>
+                    <th class="py-2 px-2 text-center">Inc.</th>
+                    <th class="py-2 px-2">Col A</th>
+                    <th class="py-2 px-2 min-w-[130px]">Col B (Concepto)</th>
+                    <th class="py-2 px-2">Col C</th>
+                    <th class="py-2 px-2 text-right min-w-[95px]">Valor USD</th>
+                    <th class="py-2 px-2 text-right min-w-[100px] bg-amber-900 text-amber-300">Col D (Cash Banco)</th>
+                    <th class="py-2 px-2">Col E</th>
+                    <th class="py-2 px-2">Col F (Tipo)</th>
+                    <th class="py-2 px-2 min-w-[115px]">Col G (No. Cuenta)</th>
+                    <th class="py-2 px-2">Col H</th>
+                    <th class="py-2 px-2">Col I (ID)</th>
+                    <th class="py-2 px-2 min-w-[105px]">Col J (Cédula/RUC)</th>
+                    <th class="py-2 px-2 min-w-[180px]">Col K (Beneficiario)</th>
+                    <th class="py-2 px-2 text-center">Col L (Bco)</th>
+                    <th class="py-2 px-2 text-center">Quitar</th>
+                  </tr>
+                </thead>
+                <tbody id="cash-aho-tbody" class="divide-y divide-slate-200 font-num"></tbody>
+                <tfoot id="cash-aho-tfoot" class="bg-amber-50 font-bold text-slate-900 font-num border-t-2 border-amber-200"></tfoot>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB-VISTA 3: DIRECTORIO PERMANENTE DE CUENTAS BANCARIAS -->
         <div id="bank-view-directorio" class="hidden space-y-4">
           <div class="bg-slate-50 border border-slate-200 rounded-xl p-4">
             <h4 class="font-bold text-slate-900 mb-3 flex items-center gap-2">
@@ -2059,7 +2129,7 @@ function doGet(e) {
 
       document.getElementById('rol-period-subtitle').textContent = periodLbl;
       document.getElementById('summary-period-lbl').textContent = periodLbl;
-      document.getElementById('cash-period-lbl').textContent = periodLbl;
+      document.querySelectorAll('.cash-period-lbl-dyn').forEach(el => el.textContent = periodLbl);
 
       document.getElementById('th-iess-emp-pct').textContent = `${cfg.iessEmpRate}%`;
       document.querySelectorAll('.lbl-emp-pct').forEach(el => el.textContent = `${cfg.iessEmpRate}%`);
@@ -2802,7 +2872,7 @@ function doGet(e) {
       const lines = [];
       let totalIESSPlanilla = 0;
 
-      // 1. Líneas del Rol de Pagos (Sueldos / Facturas de empleados)
+      // 1. Líneas del Rol de Pagos -> Cuenta Corriente
       period.employees.forEach(emp => {
         const m = calcEmployeeMetrics(emp);
         totalIESSPlanilla += m.iessTotal;
@@ -2810,6 +2880,7 @@ function doGet(e) {
         const bank = findBankAccountForPerson(emp.name, emp.cedula);
         lines.push({
           id: 'cash-emp-' + emp.id,
+          sourceAccount: 'corriente',
           include: true,
           colA: 'PA',
           concept: (emp.cashConcept || (bank ? bank.defaultConcept : 'SUELDO')).toUpperCase(),
@@ -2826,12 +2897,13 @@ function doGet(e) {
         });
       });
 
-      // 1B. Planilla Mensual IESS -> Cuenta de ahorros de IRENE ESTRADA GONZALEZ (2212644448)
+      // 1B. Planilla Mensual IESS -> Cuenta Corriente (transferida a cta ahorros Irene Estrada González)
       const iessNet = round2(totalIESSPlanilla);
       if (iessNet > 0) {
         const iessBank = findBankAccountForPerson('IESS');
         lines.push({
           id: 'cash-iess-planilla',
+          sourceAccount: 'corriente',
           include: true,
           colA: 'PA',
           concept: (iessBank && iessBank.defaultConcept ? iessBank.defaultConcept : 'IESS').toUpperCase(),
@@ -2848,13 +2920,15 @@ function doGet(e) {
         });
       }
 
-      // 2. Líneas del Presupuesto Mensual (Otros Pagos + Cuenta de Ahorros)
+      // 2. Líneas del Presupuesto Mensual separadas por Cuenta Corriente ('otros') y Cuenta de Ahorros ('ahorros')
       period.expenses.forEach(exp => {
         const net = calcExpenseMetrics(exp).net;
         if (net <= 0) return;
         const bank = findBankAccountForPerson(exp.beneficiary);
+        const srcAcc = exp.category === 'ahorros' ? 'ahorros' : 'corriente';
         lines.push({
           id: 'cash-exp-' + exp.id,
+          sourceAccount: srcAcc,
           include: true,
           colA: 'PA',
           concept: (exp.detail || (bank ? bank.defaultConcept : 'FACTURA')).toUpperCase().slice(0, 20),
@@ -2878,6 +2952,10 @@ function doGet(e) {
       const period = getCurrentPeriod();
       if (!Array.isArray(period.customCashBatch)) {
         period.customCashBatch = buildCashBatchFromPeriod();
+      } else {
+        period.customCashBatch.forEach(l => {
+          if (!l.sourceAccount) l.sourceAccount = 'corriente';
+        });
       }
       return period.customCashBatch;
     }
@@ -2887,13 +2965,13 @@ function doGet(e) {
       period.customCashBatch = buildCashBatchFromPeriod();
       saveState();
       renderCashBatchTable();
-      if (notify) showToast('Lote Cash Management resincronizado con los montos del mes.');
+      if (notify) showToast('Lotes Cash Management (Corriente y Ahorros) resincronizados.');
     }
 
-    function openBankModal() {
+    function openBankModal(initialTab = 'corriente') {
       syncCashBatchFromCurrentMonth(false);
       renderBankDirectoryTable();
-      switchBankSubtab('lote');
+      switchBankSubtab(initialTab);
       const modal = document.getElementById('bank-modal');
       modal.classList.remove('hidden');
       modal.classList.add('flex');
@@ -2906,101 +2984,114 @@ function doGet(e) {
     }
 
     function switchBankSubtab(subtab) {
-      const loteView = document.getElementById('bank-view-lote');
-      const dirView = document.getElementById('bank-view-directorio');
-      const btnLote = document.getElementById('bank-subtab-lote');
-      const btnDir = document.getElementById('bank-subtab-directorio');
-
-      if (subtab === 'lote') {
-        loteView.classList.remove('hidden');
-        dirView.classList.add('hidden');
-        btnLote.className = 'px-4 py-2 text-xs font-bold rounded-t-xl bg-white text-slate-900 border-t border-x border-slate-200';
-        btnDir.className = 'px-4 py-2 text-xs font-semibold rounded-t-xl text-slate-600 hover:text-slate-900';
-      } else {
-        loteView.classList.add('hidden');
-        dirView.classList.remove('hidden');
-        btnDir.className = 'px-4 py-2 text-xs font-bold rounded-t-xl bg-white text-slate-900 border-t border-x border-slate-200';
-        btnLote.className = 'px-4 py-2 text-xs font-semibold rounded-t-xl text-slate-600 hover:text-slate-900';
-      }
+      ['corriente', 'ahorros', 'directorio'].forEach(tab => {
+        const viewEl = document.getElementById(`bank-view-${tab}`);
+        const btnEl = document.getElementById(`bank-subtab-${tab}`);
+        if (!viewEl || !btnEl) return;
+        if (tab === subtab) {
+          viewEl.classList.remove('hidden');
+          btnEl.className = 'px-4 py-2 text-xs font-bold rounded-t-xl bg-white text-slate-900 border-t border-x border-slate-200';
+        } else {
+          viewEl.classList.add('hidden');
+          btnEl.className = 'px-4 py-2 text-xs font-semibold rounded-t-xl text-slate-600 hover:text-slate-900';
+        }
+      });
     }
 
-    function renderCashBatchTable() {
-      const batch = getActiveCashBatch();
-      const tbody = document.getElementById('cash-preview-tbody');
-      const tfoot = document.getElementById('cash-preview-tfoot');
+    function renderSingleCashTable(sourceAcc, tbodyId, tfootId, countId) {
+      const fullBatch = getActiveCashBatch();
+      const tbody = document.getElementById(tbodyId);
+      const tfoot = document.getElementById(tfootId);
+      if (!tbody || !tfoot) return;
 
-      document.getElementById('cash-batch-count').textContent = batch.filter(l => l.include).length;
+      const filtered = fullBatch
+        .map((line, globalIdx) => ({ line, globalIdx }))
+        .filter(item => (item.line.sourceAccount || 'corriente') === sourceAcc);
+
+      const countEl = document.getElementById(countId);
+      if (countEl) countEl.textContent = filtered.filter(x => x.line.include).length;
+
       tbody.innerHTML = '';
-
       let totalUSD = 0;
       let totalCents = 0;
 
-      batch.forEach((line, idx) => {
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="15" class="py-6 text-center font-sans text-slate-400">No hay registros en ${sourceAcc === 'ahorros' ? 'Cuenta de Ahorros' : 'Cuenta Corriente'} para este periodo.</td></tr>`;
+      }
+
+      filtered.forEach(({ line, globalIdx }) => {
         const cents = toCashCentsInt(line.amountUSD);
         if (line.include) {
           totalUSD += Number(line.amountUSD) || 0;
           totalCents += cents;
         }
         const missingBank = !line.accNumber || !line.idNumber;
+        const badgeBg = sourceAcc === 'ahorros' ? 'bg-amber-50/90 text-amber-900' : 'bg-sky-50/90 text-sky-900';
 
         const tr = document.createElement('tr');
         tr.className = `${line.include ? (missingBank ? 'bg-rose-50/70' : 'bg-white hover:bg-slate-50') : 'bg-slate-100 opacity-50'}`;
         tr.innerHTML = `
           <td class="py-1.5 px-2 text-center">
-            <input type="checkbox" ${line.include ? 'checked' : ''} onchange="updateCashLine(${idx}, 'include', this.checked)" class="rounded text-emerald-600 cursor-pointer" />
+            <input type="checkbox" ${line.include ? 'checked' : ''} onchange="updateCashLine(${globalIdx}, 'include', this.checked)" class="rounded text-emerald-600 cursor-pointer" />
           </td>
           <td class="py-1.5 px-2 font-bold text-slate-600">PA</td>
           <td class="py-1.5 px-1.5">
-            <input type="text" value="${line.concept}" onchange="updateCashLine(${idx}, 'concept', this.value.toUpperCase())" class="w-full px-1.5 py-1 rounded border border-slate-300 bg-white uppercase font-sans font-semibold text-slate-900" />
+            <input type="text" value="${line.concept}" onchange="updateCashLine(${globalIdx}, 'concept', this.value.toUpperCase())" class="w-full px-1.5 py-1 rounded border border-slate-300 bg-white uppercase font-sans font-semibold text-slate-900" />
           </td>
           <td class="py-1.5 px-2 text-slate-600">USD</td>
           <td class="py-1.5 px-1.5 text-right">
-            <input type="number" step="0.01" value="${Number(line.amountUSD).toFixed(2)}" onchange="updateCashLine(${idx}, 'amountUSD', parseFloat(this.value)||0)" class="w-24 text-right px-1.5 py-1 rounded border border-slate-300 bg-white font-bold text-slate-900" />
+            <input type="number" step="0.01" value="${Number(line.amountUSD).toFixed(2)}" onchange="updateCashLine(${globalIdx}, 'amountUSD', parseFloat(this.value)||0)" class="w-24 text-right px-1.5 py-1 rounded border border-slate-300 bg-white font-bold text-slate-900" />
           </td>
-          <td class="py-1.5 px-2 text-right font-extrabold text-emerald-800 bg-emerald-50/80">${cents}</td>
+          <td class="py-1.5 px-2 text-right font-extrabold ${badgeBg}">${cents}</td>
           <td class="py-1.5 px-2 text-slate-600">CTA</td>
           <td class="py-1.5 px-1.5">
-            <select onchange="updateCashLine(${idx}, 'accType', this.value)" class="px-1 py-1 rounded border border-slate-300 bg-white font-semibold">
+            <select onchange="updateCashLine(${globalIdx}, 'accType', this.value)" class="px-1 py-1 rounded border border-slate-300 bg-white font-semibold">
               <option value="AHO" ${line.accType === 'AHO' ? 'selected' : ''}>AHO</option>
               <option value="CTE" ${line.accType === 'CTE' ? 'selected' : ''}>CTE</option>
             </select>
           </td>
           <td class="py-1.5 px-1.5">
-            <input type="text" value="${line.accNumber}" placeholder="Falta cuenta" onchange="updateCashLine(${idx}, 'accNumber', this.value.trim())" class="w-full px-1.5 py-1 rounded border ${!line.accNumber ? 'border-rose-400 bg-rose-50' : 'border-slate-300 bg-white'}" />
+            <input type="text" value="${line.accNumber}" placeholder="Falta cuenta" onchange="updateCashLine(${globalIdx}, 'accNumber', this.value.trim())" class="w-full px-1.5 py-1 rounded border ${!line.accNumber ? 'border-rose-400 bg-rose-50' : 'border-slate-300 bg-white'}" />
           </td>
           <td class="py-1.5 px-2 text-slate-600">PAGOS</td>
           <td class="py-1.5 px-1.5">
-            <select onchange="updateCashLine(${idx}, 'idType', this.value)" class="px-1 py-1 rounded border border-slate-300 bg-white font-semibold">
+            <select onchange="updateCashLine(${globalIdx}, 'idType', this.value)" class="px-1 py-1 rounded border border-slate-300 bg-white font-semibold">
               <option value="C" ${line.idType === 'C' ? 'selected' : ''}>C</option>
               <option value="R" ${line.idType === 'R' ? 'selected' : ''}>R</option>
             </select>
           </td>
           <td class="py-1.5 px-1.5">
-            <input type="text" value="${line.idNumber}" placeholder="Cédula/RUC" onchange="updateCashLine(${idx}, 'idNumber', this.value.trim())" class="w-full px-1.5 py-1 rounded border ${!line.idNumber ? 'border-rose-400 bg-rose-50' : 'border-slate-300 bg-white'}" />
+            <input type="text" value="${line.idNumber}" placeholder="Cédula/RUC" onchange="updateCashLine(${globalIdx}, 'idNumber', this.value.trim())" class="w-full px-1.5 py-1 rounded border ${!line.idNumber ? 'border-rose-400 bg-rose-50' : 'border-slate-300 bg-white'}" />
           </td>
           <td class="py-1.5 px-1.5 font-sans">
-            <input type="text" value="${line.beneficiary}" onchange="updateCashLine(${idx}, 'beneficiary', this.value.toUpperCase())" class="w-full px-1.5 py-1 rounded border border-slate-300 bg-white uppercase font-semibold text-slate-900" />
+            <input type="text" value="${line.beneficiary}" onchange="updateCashLine(${globalIdx}, 'beneficiary', this.value.toUpperCase())" class="w-full px-1.5 py-1 rounded border border-slate-300 bg-white uppercase font-semibold text-slate-900" />
           </td>
           <td class="py-1.5 px-1.5 text-center">
-            <input type="text" value="${line.bankCode}" onchange="updateCashLine(${idx}, 'bankCode', this.value.trim())" class="w-12 text-center px-1 py-1 rounded border border-slate-300 bg-white font-bold" />
+            <input type="text" value="${line.bankCode}" onchange="updateCashLine(${globalIdx}, 'bankCode', this.value.trim())" class="w-12 text-center px-1 py-1 rounded border border-slate-300 bg-white font-bold" />
           </td>
           <td class="py-1.5 px-2 text-center">
-            <button onclick="removeCashLine(${idx})" class="text-slate-400 hover:text-rose-600 p-1" title="Eliminar línea"><i class="fa-solid fa-xmark"></i></button>
+            <button onclick="removeCashLine(${globalIdx})" class="text-slate-400 hover:text-rose-600 p-1" title="Eliminar línea"><i class="fa-solid fa-xmark"></i></button>
           </td>
         `;
         tbody.appendChild(tr);
       });
 
+      const labelAcc = sourceAcc === 'ahorros' ? 'Cuenta de Ahorros' : 'Cuenta Corriente';
       tfoot.innerHTML = `
         <tr>
-          <td colspan="4" class="py-2.5 px-3 text-right font-sans uppercase">Total Lote Seleccionado:</td>
+          <td colspan="4" class="py-2.5 px-3 text-right font-sans uppercase">Total ${labelAcc}:</td>
           <td class="py-2.5 px-2 text-right text-blue-900">${fmtMoney(round2(totalUSD))}</td>
           <td class="py-2.5 px-2 text-right text-emerald-800 bg-emerald-100">${totalCents}</td>
           <td colspan="9" class="py-2.5 px-3 font-sans text-[11px] font-normal text-slate-600">
-            * Al descargar, se exportan exactamente las 12 columnas (A–L) sin cabecera, listas para subir al Cash Management.
+            * Exporta exactamente las 12 columnas (A–L) sin cabecera en centavos enteros para ${labelAcc}.
           </td>
         </tr>
       `;
+    }
+
+    function renderCashBatchTable() {
+      renderSingleCashTable('corriente', 'cash-corr-tbody', 'cash-corr-tfoot', 'cash-corr-count');
+      renderSingleCashTable('ahorros', 'cash-aho-tbody', 'cash-aho-tfoot', 'cash-aho-count');
     }
 
     function updateCashLine(index, field, value) {
@@ -3018,11 +3109,12 @@ function doGet(e) {
       renderCashBatchTable();
     }
 
-    function addManualCashLine() {
+    function addManualCashLine(sourceAcc = 'corriente') {
       const batch = getActiveCashBatch();
       const firstDir = appState.bankDirectory[0] || { name: '', idType: 'C', idNumber: '', accType: 'AHO', accNumber: '', bankCode: '10', defaultConcept: 'FACTURA' };
       batch.push({
         id: 'cash-man-' + Date.now(),
+        sourceAccount: sourceAcc,
         include: true,
         colA: 'PA',
         concept: 'FACTURA',
@@ -3041,17 +3133,23 @@ function doGet(e) {
       renderCashBatchTable();
     }
 
-    // Exportación Excel Exacta para Cash Management del Banco (12 columnas, sin encabezados, centavos sin punto ni coma, ceros iniciales preservados)
-    function exportCashManagementExcel() {
-      const batch = getActiveCashBatch().filter(l => l.include && (Number(l.amountUSD) || 0) > 0);
+    // Exportación Excel Exacta para Cash Management del Banco (separado por Cuenta Corriente o Cuenta de Ahorros)
+    function exportCashManagementExcel(sourceAcc = 'corriente') {
+      const batch = getActiveCashBatch().filter(l =>
+        (l.sourceAccount || 'corriente') === sourceAcc &&
+        l.include &&
+        (Number(l.amountUSD) || 0) > 0
+      );
+      const labelAcc = sourceAcc === 'ahorros' ? 'Cuenta de Ahorros' : 'Cuenta Corriente';
+
       if (batch.length === 0) {
-        showToast('No hay líneas activas con monto mayor a $0.00 para exportar.', 'warning');
+        showToast(`No hay líneas activas con monto mayor a $0.00 en ${labelAcc}.`, 'warning');
         return;
       }
 
       const missing = batch.filter(l => !l.accNumber || !l.idNumber);
       if (missing.length > 0) {
-        showToast(`Atención: ${missing.length} línea(s) tienen cuenta o cédula vacía (resaltadas en rojo).`, 'warning');
+        showToast(`Atención: ${missing.length} línea(s) de ${labelAcc} tienen cuenta o cédula vacía.`, 'warning');
       }
 
       const ws = {};
@@ -3061,13 +3159,13 @@ function doGet(e) {
           { v: 'PA', t: 's' },
           { v: (line.concept || 'PAGO').toUpperCase(), t: 's' },
           { v: 'USD', t: 's' },
-          { v: centsInt, t: 'n', z: '0' }, // Columna D: entero sin punto ni coma (ej. 350000)
+          { v: centsInt, t: 'n', z: '0' }, // Columna D: entero sin punto ni coma
           { v: 'CTA', t: 's' },
           { v: (line.accType || 'AHO').toUpperCase(), t: 's' },
-          { v: String(line.accNumber || '').trim(), t: 's', z: '@' }, // Columna G: texto para conservar ceros iniciales (0019333838) y números largos (406115396206)
+          { v: String(line.accNumber || '').trim(), t: 's', z: '@' }, // Columna G: texto con ceros iniciales
           { v: 'PAGOS', t: 's' },
           { v: (line.idType || 'C').toUpperCase(), t: 's' },
-          { v: String(line.idNumber || '').trim(), t: 's', z: '@' }, // Columna J: texto para conservar ceros iniciales en cédula/RUC (0908975519)
+          { v: String(line.idNumber || '').trim(), t: 's', z: '@' }, // Columna J: texto con ceros iniciales
           { v: (line.beneficiary || '').toUpperCase(), t: 's' },
           { v: Number(line.bankCode) || String(line.bankCode || '10'), t: isNaN(Number(line.bankCode)) ? 's' : 'n' }
         ];
@@ -3099,11 +3197,13 @@ function doGet(e) {
       ];
 
       const wb = XLSX.utils.book_new();
-      XLSX.utils.book_append_sheet(wb, ws, 'CASH');
+      const sheetName = sourceAcc === 'ahorros' ? 'CASH_AHORROS' : 'CASH_CORRIENTE';
+      const fileTag = sourceAcc === 'ahorros' ? 'Cta_Ahorros' : 'Cta_Corriente';
+      XLSX.utils.book_append_sheet(wb, ws, sheetName);
 
-      const fileName = `Cash_Management_${appState.config.companyName.replace(/\s+/g, '_')}_${getActivePeriodKey()}.xlsx`;
+      const fileName = `Cash_Management_${fileTag}_${appState.config.companyName.replace(/\s+/g, '_')}_${getActivePeriodKey()}.xlsx`;
       XLSX.writeFile(wb, fileName);
-      showToast('Plantilla Cash Management descargada en formato exacto del banco.');
+      showToast(`Plantilla Cash Management (${labelAcc}) descargada en formato exacto del banco.`);
     }
 
     // Renderizado y CRUD del Directorio Bancario Permanente
