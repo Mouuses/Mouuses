@@ -6,7 +6,7 @@
   <title>Gestor de Rol de Pagos y Presupuesto Mensual | AUTOFLEX S.A.</title>
   
   <!-- Tailwind CSS CDN -->
-  <script type="text/javascript" src="https://ff.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=t149rHGeLO2SccpUXdS8jmY6g3m0u5UeTa7BLfYsA73ciDixQ_i4hm5R2RYhlXkY9iCnr9GUiAijB-UIHUcdNyvMm8Kmg1DCms4iqDbb0OaJq7rnUqDNuJuYNGEXg-_vTmpeKoazQ6oSr3KIxdmboJrxOy1PRdq7fI9wr20hNXIAurcllb4B5pnEWZnoxBLhwK_CQYsis-WqN2hVjBFP91Osx30ru3flKdE3GnLnAtgZZf0v45Bl6LVRrAbt3MLXg2O2W_Li4Dg_O5W_7gOnWeER03SXtG_TfSJDPY9AzDjBLrs-TFF8rsRN2D4XGs7cql4Pr1xVDXs9NvXYTuGuTQ" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://ff.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24tcnQudXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBMVpEQmpZbVJsTlRNellUaGtNVEl5TURBd05qWXlZV1kyTVdWbE5UWTBNVEE0T0RSaVkyTmtaVEl3TXpVM05qQVNDeElIRUl2YWhvZm9HaGdCJmZpbGVuYW1lPWluZGV4Lmh0bWwmb3BpPTEwMzEzNTA1MCZhdXRodXNlcj0x"/><script src="https://cdn.tailwindcss.com"></script>
+  <script type="text/javascript" src="https://ff.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=5P76MXGCrIF5m8cceXB0EmcI2-u5g_uUlQiWsp1BdSJaY2fFPqjSHJpWt3Lh_l4tNP6jR2QQBC9QdE_0xq2NvWDg859Cp6awV0xhEPRsYy-04iMYOqYYA7JsV_xAy6HtkwwVMnYO-AFuYQq3FMFXfDXbAwU7e8H44tKyqT07lVQY_CZlmPfHGI7K_fdmoHAW4QWKate8PQFRxjW8-CgSQ3JvDGGS_Nif9IkH1UUSqtAE-OA0QGP_QL_8AzfIcGThqkdWuua00f4IWLGtREr9Q54B5IjlBamzGAz4FJoXUC7ELZGeCTD-cPxwjuP-X7L_oWNSInnFVhwd3ntHK2SuyQ" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://ff.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24tcnQudXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBMk5qWXhPVFptTkdJMk9EZ3daREV5TURBd05qWXlZV1psTXpRNFlUazRNakF4TXpBMllUUm1PVFV6TVRFME5ETVNDeElIRUl2YWhvZm9HaGdCJmZpbGVuYW1lPWluZGV4Lmh0bWwmb3BpPTEwMzEzNTA1MCZhdXRodXNlcj0x"/><script src="https://cdn.tailwindcss.com"></script>
   
   <!-- Google Fonts: Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1313,10 +1313,16 @@
         </div>
 
         <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
-          <button type="button" onclick="pullFromGoogleSheets()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold transition">
-            <i class="fa-solid fa-cloud-arrow-down text-sky-400"></i>
-            <span>Recuperar Datos desde Google Sheets</span>
-          </button>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="pullFromGoogleSheets(false)" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold transition">
+              <i class="fa-solid fa-cloud-arrow-down text-sky-400"></i>
+              <span>Traer Datos desde Sheets</span>
+            </button>
+            <button type="button" onclick="copyShareableLinkWithSheets()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold transition" title="Copia el enlace de GitHub con la URL de sincronización ya incluida para abrirlo en tu celular u otra PC">
+              <i class="fa-solid fa-share-nodes"></i>
+              <span>Copiar Link para Celular / Otra PC</span>
+            </button>
+          </div>
           <span id="sheets-last-sync-lbl" class="text-[11px] text-slate-500 font-medium">Sin sincronizar aún</span>
         </div>
 
@@ -1331,27 +1337,48 @@
           <pre id="apps-script-snippet" class="bg-slate-900 text-emerald-300 p-3 rounded-xl text-[10px] font-num overflow-x-auto leading-relaxed select-all">function doPost(e) {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
   var payload = JSON.parse(e.postData.contents);
-  
-  // 1. Guardar respaldo JSON completo en pestaña oculta/técnica DB_JSON
+
+  // 1. Guardar respaldo JSON completo dividido en bloques de 45,000 caracteres (evita límite 50k de celda)
   var dbSheet = ss.getSheetByName('DB_JSON') || ss.insertSheet('DB_JSON');
   dbSheet.clear();
-  dbSheet.getRange(1, 1).setValue(JSON.stringify(payload.state));
-  dbSheet.getRange(2, 1).setValue('Actualizado: ' + new Date().toLocaleString());
-
-  // 2. Escribir resumen legible del periodo activo en pestaña del mes
-  var tabName = payload.periodKey || 'NOMINA';
-  var sheet = ss.getSheetByName(tabName) || ss.insertSheet(tabName);
-  sheet.clear();
-  if (payload.rows && payload.rows.length > 0) {
-    sheet.getRange(1, 1, payload.rows.length, payload.rows[0].length).setValues(payload.rows);
+  var jsonStr = JSON.stringify(payload.state);
+  var chunkSize = 45000;
+  var chunks = [];
+  for (var i = 0; i &lt; jsonStr.length; i += chunkSize) {
+    chunks.push([jsonStr.substring(i, i + chunkSize)]);
   }
-  return ContentService.createTextOutput(JSON.stringify({ status: 'ok' })).setMimeType(ContentService.MimeType.JSON);
+  if (chunks.length &gt; 0) {
+    dbSheet.getRange(1, 1, chunks.length, 1).setValues(chunks);
+  }
+  dbSheet.getRange(chunks.length + 1, 2).setValue('Actualizado: ' + new Date().toLocaleString());
+
+  // 2. Escribir resumen legible de TODOS los meses guardados
+  var allSheets = payload.allPeriodRows || {};
+  Object.keys(allSheets).forEach(function(tabName) {
+    var rows = allSheets[tabName];
+    if (rows &amp;&amp; rows.length &gt; 0) {
+      var sheet = ss.getSheetByName(tabName) || ss.insertSheet(tabName);
+      sheet.clear();
+      sheet.getRange(1, 1, rows.length, rows[0].length).setValues(rows);
+    }
+  });
+
+  return ContentService.createTextOutput(JSON.stringify({ status: 'ok', chunks: chunks.length })).setMimeType(ContentService.MimeType.JSON);
 }
 
 function doGet(e) {
   var ss = SpreadsheetApp.getActiveSpreadsheet();
   var dbSheet = ss.getSheetByName('DB_JSON');
-  var raw = dbSheet ? dbSheet.getRange(1, 1).getValue() : '';
+  var raw = '';
+  if (dbSheet) {
+    var lastRow = dbSheet.getLastRow();
+    if (lastRow &gt; 0) {
+      var vals = dbSheet.getRange(1, 1, lastRow, 1).getValues();
+      for (var i = 0; i &lt; vals.length; i++) {
+        if (vals[i][0]) raw += String(vals[i][0]);
+      }
+    }
+  }
   return ContentService.createTextOutput(raw || '{}').setMimeType(ContentService.MimeType.JSON);
 }</pre>
         </div>
@@ -1816,15 +1843,24 @@ function doGet(e) {
       modal.classList.remove('flex');
     }
 
-    function saveSheetsUrlConfig(e) {
+    async function saveSheetsUrlConfig(e) {
       e.preventDefault();
-      appState.config.googleSheetsUrl = document.getElementById('cfg-sheets-url').value.trim();
-      appState.config.autoSyncSheets = document.getElementById('cfg-sheets-autosync').checked;
+      const newUrl = document.getElementById('cfg-sheets-url').value.trim();
+      const autoSync = document.getElementById('cfg-sheets-autosync').checked;
+      appState.config.googleSheetsUrl = newUrl;
+      appState.config.autoSyncSheets = autoSync;
       saveState();
       closeSheetsUrlModal();
-      showToast('URL de Google Sheets guardada correctamente.');
-      if (appState.config.googleSheetsUrl) {
-        syncWithGoogleSheets(false);
+
+      if (!newUrl) {
+        showToast('URL de Google Sheets eliminada.', 'info');
+        return;
+      }
+
+      // Al conectar una URL en un dispositivo nuevo, primero verificamos si ya hay datos en la nube para NO sobrescribirlos
+      const pulled = await pullFromGoogleSheets(true);
+      if (!pulled) {
+        await syncWithGoogleSheets(false);
       }
     }
 
@@ -1835,15 +1871,23 @@ function doGet(e) {
       });
     }
 
-    function buildSheetsSummaryRows() {
+    function copyShareableLinkWithSheets() {
+      const url = (document.getElementById('cfg-sheets-url').value || appState.config.googleSheetsUrl || '').trim();
+      const baseUrl = window.location.href.split('#')[0].split('?')[0];
+      const shareUrl = url ? `${baseUrl}#sheets=${encodeURIComponent(url)}` : baseUrl;
+      navigator.clipboard.writeText(shareUrl).then(() => {
+        showToast('Enlace compartible copiado. Ábrelo en tu celular u otra PC y se sincronizará solo.');
+      });
+    }
+
+    function buildSheetsSummaryRowsForPeriod(periodKey, period) {
       const cfg = appState.config;
-      const period = getCurrentPeriod();
-      const periodLbl = getActivePeriodLabel();
+      const periodLbl = periodKey.replace('_', ' ');
       const rows = [
         [cfg.companyName, `ROL Y PRESUPUESTO - ${periodLbl}`, '', '', '', '', '', '', '', '', '', '', ''],
         ['No.', 'EMPLEADO', 'CÉDULA', 'SUELDO', 'BONIFICACIÓN', 'COMISIÓN', 'DÉCIMO 3°', 'DÉCIMO 4°', 'F. RESERVA', 'TOT. INGRESOS', 'IESS 9.45%', 'TOT. EGRESOS', 'NETO A RECIBIR']
       ];
-      period.employees.forEach((emp, i) => {
+      (period.employees || []).forEach((emp, i) => {
         const m = calcEmployeeMetrics(emp);
         rows.push([
           i + 1, emp.name, emp.cedula,
@@ -1854,11 +1898,19 @@ function doGet(e) {
       });
       rows.push(['', '', '', '', '', '', '', '', '', '', '', '', '']);
       rows.push(['PRESUPUESTO / FACTURAS', 'BENEFICIARIO', 'CONCEPTO', 'NO. RETENCIÓN', 'SUBTOTAL', 'IVA', 'RET. FUENTE', 'RET. IVA', 'DESCUENTO', 'NETO A PAGAR', 'ESTADO', '', '']);
-      period.expenses.forEach(exp => {
+      (period.expenses || []).forEach(exp => {
         const em = calcExpenseMetrics(exp);
         rows.push([exp.category.toUpperCase(), exp.beneficiary, exp.detail, exp.retentionNumber || '', em.sub, em.ivaVal, em.retFuente, em.retIva, em.adv, em.net, exp.status, '', '']);
       });
       return rows;
+    }
+
+    function buildAllPeriodsSheetsRows() {
+      const result = {};
+      Object.keys(appState.periods || {}).forEach(pKey => {
+        result[pKey] = buildSheetsSummaryRowsForPeriod(pKey, appState.periods[pKey]);
+      });
+      return result;
     }
 
     async function syncWithGoogleSheets(silent = false) {
@@ -1879,11 +1931,16 @@ function doGet(e) {
       }
 
       try {
+        // Excluir customCashBatch temporal para mantener el respaldo liviano y rápido
+        const cleanState = JSON.parse(JSON.stringify(appState));
+        Object.values(cleanState.periods || {}).forEach(p => { if (p) p.customCashBatch = null; });
+
         const payload = {
           periodKey: getActivePeriodKey(),
           periodLabel: getActivePeriodLabel(),
-          rows: buildSheetsSummaryRows(),
-          state: appState
+          rows: buildSheetsSummaryRowsForPeriod(getActivePeriodKey(), getCurrentPeriod()),
+          allPeriodRows: buildAllPeriodsSheetsRows(),
+          state: cleanState
         };
 
         await fetch(url, {
@@ -1897,7 +1954,7 @@ function doGet(e) {
         const lbl = document.getElementById('sheets-last-sync-lbl');
         if (lbl) lbl.textContent = `Última sincronización: ${nowStr}`;
         if (!silent) {
-          showToast(`Información sincronizada con Google Sheets (${getActivePeriodLabel()}).`);
+          showToast(`Todos los meses y cuentas sincronizados con Google Sheets.`);
         }
       } catch (err) {
         console.error('Error sincronizando con Google Sheets:', err);
@@ -1912,28 +1969,45 @@ function doGet(e) {
       }
     }
 
-    async function pullFromGoogleSheets() {
+    async function pullFromGoogleSheets(silent = false) {
       const url = (appState.config.googleSheetsUrl || '').trim();
       if (!url) {
-        showToast('Ingresa primero la URL de Google Apps Script.', 'warning');
-        return;
+        if (!silent) showToast('Ingresa primero la URL de Google Apps Script.', 'warning');
+        return false;
       }
       try {
-        showToast('Descargando datos desde Google Sheets...', 'info');
-        const resp = await fetch(url);
-        const remoteState = await resp.json();
-        if (remoteState && remoteState.config && remoteState.periods) {
+        if (!silent) showToast('Descargando datos desde Google Sheets...', 'info');
+        const sep = url.includes('?') ? '&' : '?';
+        const resp = await fetch(`${url}${sep}t=${Date.now()}`, {
+          method: 'GET',
+          redirect: 'follow',
+          cache: 'no-store'
+        });
+        const text = await resp.text();
+        const remoteState = JSON.parse(text);
+        if (remoteState && remoteState.config && remoteState.periods && Object.keys(remoteState.periods).length > 0) {
           remoteState.config.googleSheetsUrl = url;
+          if (appState.config && appState.config.autoSyncSheets !== undefined) {
+            remoteState.config.autoSyncSheets = appState.config.autoSyncSheets || remoteState.config.autoSyncSheets;
+          }
           appState = remoteState;
           renderAll();
           closeSheetsUrlModal();
-          showToast('Datos recuperados desde Google Sheets exitosamente.');
+          const nowStr = new Date().toLocaleTimeString();
+          const lbl = document.getElementById('sheets-last-sync-lbl');
+          if (lbl) lbl.textContent = `Datos cargados desde Sheets: ${nowStr}`;
+          showToast('Datos sincronizados desde Google Sheets exitosamente.');
+          return true;
         } else {
-          showToast('No se encontraron datos guardados en ese Google Sheet.', 'warning');
+          if (!silent) showToast('No se encontraron datos previos en ese Google Sheet.', 'warning');
+          return false;
         }
       } catch (err) {
-        console.error(err);
-        showToast('Error al leer desde Google Sheets. Verifica los permisos del script.', 'warning');
+        console.error('Error al leer desde Google Sheets:', err);
+        if (!silent) {
+          showToast('Error al leer desde Google Sheets. Asegúrate de actualizar el código Apps Script y publicar nueva versión.', 'warning');
+        }
+        return false;
       }
     }
 
@@ -4069,7 +4143,23 @@ function doGet(e) {
     }
 
     window.addEventListener('DOMContentLoaded', () => {
+      // Detectar si el enlace compartido trae la URL de Google Sheets (#sheets=... o ?sheets=...)
+      try {
+        const hashMatch = window.location.hash.match(/sheets=([^&]+)/);
+        const searchParams = new URLSearchParams(window.location.search);
+        const urlParam = hashMatch ? decodeURIComponent(hashMatch[1]) : searchParams.get('sheets');
+        if (urlParam && urlParam.startsWith('http')) {
+          appState.config.googleSheetsUrl = urlParam.trim();
+          appState.config.autoSyncSheets = true;
+        }
+      } catch (e) { console.error(e); }
+
       renderAll();
+
+      // Si hay URL de Google Sheets configurada, traer automáticamente los datos más recientes de la nube
+      if (appState.config && appState.config.googleSheetsUrl) {
+        pullFromGoogleSheets(true);
+      }
     });
   </script>
 </body>
